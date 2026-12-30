@@ -1,6 +1,6 @@
 # VaaniAI · वाणी असिस्टेंट (Android App)
 
-> 📲 **APK डाउनलोड करें:** [GitHub Releases](https://github.com/pradeepnetam10999-cmyk/VaaniAI/releases/latest) से **`VaaniAI-debug.apk`** डाउनलोड करें।
+> 📲 **APK डाउनलोड करें (Android फोन के लिए — arm64-v8a + armeabi-v7a):** [VaaniAI-debug.apk डाउनलोड करें](https://github.com/pradeepnetam10999-cmyk/VaaniAI/raw/main/apk/VaaniAI-debug.apk) (या [apk/VaaniAI-debug.apk](apk/VaaniAI-debug.apk) खोलकर *Download raw file* दबाएं)
 
 **VaaniAI** एक हिंदी-फर्स्ट Android असिस्टेंट ऐप है जो **आवाज़ (Speech)** और **टैप (Floating Bubble)** दोनों से चलता है, बैकग्राउंड में काम करता है, और किसी भी ऐप के ऊपर **लिखे शब्दों के ठीक ऊपर हिंदी अनुवाद** दिखाता है।
 
