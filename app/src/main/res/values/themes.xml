@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.VaaniAI" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/vaani_saffron</item>
+        <item name="colorOnPrimary">@color/vaani_text_dark</item>
+        <item name="colorSecondary">@color/vaani_teal</item>
+        <item name="colorOnSecondary">@color/vaani_text_dark</item>
+        <item name="android:windowBackground">@color/vaani_bg</item>
+        <item name="android:colorBackground">@color/vaani_bg</item>
+        <item name="android:statusBarColor">@color/vaani_bg</item>
+        <item name="android:navigationBarColor">@color/vaani_bg</item>
+    </style>
+</resources>

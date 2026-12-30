@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VaaniAI · वाणी</string>
+    <string name="accessibility_service_label">VaaniAI · स्क्रीन नियंत्रण और हिंदी अनुवाद</string>
+    <string name="accessibility_service_desc">यह सेवा वाणी असिस्टेंट को स्क्रीन पर लिखे शब्दों को हिंदी में अनुवाद करने, बोलकर समझाने, किसी भी ऐप में टाइप करने और वॉइस कमांड से बटन दबाने में मदद करती है।</string>
+    <string name="notif_channel_name">वाणी बैकग्राउंड असिस्टेंट</string>
+    <string name="notif_channel_desc">फ्लोटिंग बबल और ऑन-स्क्रीन हिंदी अनुवाद सेवा को चालू रखता है।</string>
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="guide_title">क्या बोल सकते हैं?</string>
+</resources>

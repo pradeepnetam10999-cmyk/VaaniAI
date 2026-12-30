@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="16dp">
+
+    <TextView
+        android:id="@+id/tv_overlay_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_status_pill"
+        android:elevation="12dp"
+        android:maxWidth="310dp"
+        android:paddingHorizontal="18dp"
+        android:paddingVertical="10dp"
+        android:text="मैं सुन रही हूँ..."
+        android:textColor="@color/vaani_text_primary"
+        android:textSize="13sp" />
+</FrameLayout>
